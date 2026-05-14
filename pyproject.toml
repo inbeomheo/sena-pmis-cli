@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sena-pmis-cli"
+version = "0.2.0"
+description = "CLI helper for sena.doallpmis.com PMIS attendance logs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openpyxl>=3.1",
+  "websocket-client>=1.8",
+]
+
+[project.scripts]
+sena-pmis = "sena_pmis.cli:main"
+pmis = "sena_pmis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

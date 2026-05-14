@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging/build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local runtime state
+.env
+*.env
+secrets/
+*.cookies
+cookies.txt
+.cache/
+
+# PMIS outputs / local data
+outputs/
+*.xlsx
+*.xls
+*.csv
+*.pipe.csv
+workers_*.json
+list.html
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
